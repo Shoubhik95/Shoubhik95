@@ -1,43 +1,48 @@
-
 <div align="center">
-  
-  <a href="https://shoubhik-bhattacharya-portfolio.vercel.app/"><img src="./header-v2.svg" alt="Shoubhik Bhattacharya — Game Artist / Technical Artist" width="100%" /></a>
 
-  <br/>
+<a href="https://shoubhik-bhattacharya-portfolio.vercel.app/"><img src="./assets/hero-v3.svg" alt="Shoubhik Bhattacharya - Game Developer and Technical Artist" width="100%" /></a>
 
-  [![Portfolio](https://img.shields.io/badge/PORTFOLIO-shoubhik--bhattacharya.vercel.app-00E5FF?style=for-the-badge&logo=vercel&logoColor=white)](https://shoubhik-bhattacharya-portfolio.vercel.app/)
-  [![LinkedIn](https://img.shields.io/badge/LINKEDIN-Shoubhik_Bhattacharya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shoubhik-bhattacharya-8b4099324)
-  [![Itch.io](https://img.shields.io/badge/ITCH.IO-Shoubhik95-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://shoubhik-bhattacharya.itch.io/)
-  [![Email](https://img.shields.io/badge/EMAIL-shoubhikbhattacharya06%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shoubhikbhattacharya06@gmail.com)
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Unreal+Engine+%2B+Unity+%2B+Blender;Shaders+%E2%80%A2+Environments+%E2%80%A2+Cinematics;Technical+Artist+%7C+Game+Designer;Currently+building+something+unannounced" alt="typing" /></a>
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-shoubhik--bhattacharya--portfolio.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://shoubhik-bhattacharya-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Shoubhik_Bhattacharya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shoubhik-bhattacharya-8b4099324)
+[![Itch.io](https://img.shields.io/badge/ITCH.IO-Shoubhik-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://shoubhik-bhattacharya.itch.io/)
+[![Email](https://img.shields.io/badge/EMAIL-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shoubhikbhattacharya06@gmail.com)
+
+<img src="./assets/stats-v3.svg" alt="stats" width="100%" />
 
 </div>
 
----
-
-## ✦ CHARACTER SELECT
+<br/>
 
 <table>
 <tr>
-<td width="240" align="center" valign="top">
-<img src="./avatar-v2.svg" width="220" alt="avatar"/>
-<br/>
-<sub><b>LVL 3+</b> · Game Artist / Technical Artist</sub>
-<br/><br/>
-<img src="https://img.shields.io/badge/CLASS-VFX_•_TA-2DE2E6?style=flat-square&labelColor=0B0A1F" />
+<td width="50%" valign="top">
+
+### ABOUT ME
+
+<img align="right" src="./avatar-v2.svg" width="150" alt="avatar" />
+
+I'm **Shoubhik**, a Game Developer & Technical Artist focused on environment design, lighting, shaders and gameplay systems. I love turning ideas into playable, cinematic experiences.
+
+📍 VIT Bhopal &nbsp;·&nbsp; 🎓 B.Tech CSE (Gaming Technology)
+<br/>🟢 **Open to internships**
+
 </td>
-<td valign="top">
+<td width="50%" valign="top">
 
-```yaml
-> whoami
+### SKILLS & TOOLS
 
-NAME       : Shoubhik Bhattacharya
-CLASS      : Technical Artist & Game Designer
-SPECIALTY  : Animations · Shaders · 3D Modelling · Playable Worlds · Environment Design
-FOCUS      : Immersive AR / VR experiences, Pipeline Development
-STATUS     : 🛠️ 1 Big Project (Active) & 🎮 4 Small Projects Completed
-LOCATION   : Bhopal, Madhya Pradesh, India
-```
-<a href="mailto:shoubhikbhattacharya06@gmail.com"><img src="https://img.shields.io/badge/✓_FIND_QUEST-2DE2E6?style=for-the-badge&labelColor=06060F" /></a>
+<img src="https://skillicons.dev/icons?i=unreal,unity,blender,godot,cpp,cs,python,git,firebase&perline=9" alt="skills" />
+
+![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white)
+![HLSL](https://img.shields.io/badge/HLSL-7C3AED?style=flat-square)
+![GLSL](https://img.shields.io/badge/GLSL-E34F26?style=flat-square)
+![Niagara](https://img.shields.io/badge/Niagara-0E1128?style=flat-square)
+![MetaHuman](https://img.shields.io/badge/MetaHuman-0E1128?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 </td>
 </tr>
@@ -45,113 +50,76 @@ LOCATION   : Bhopal, Madhya Pradesh, India
 
 ---
 
-## 🖥️ SYSTEM STATUS: ACTIVE DEVELOPMENT
-```
-[====================== SYSTEM OVERVIEW ======================]
- STATUS     : 🟢 Active Dev      | EXPERIENCE : 3+ Years (Game Journey)
- LOCATION   : Bhopal, MP, India  | ROLE       : Technical Artist & Game Designer
- ENGINE     : Unreal, Unity      | PIPELINE   : Blender ➡️ Figma ➡️ Game Code
-[=============================================================]
-```
-
----
-
-## 🌌 THE GAMING JOURNEY (3+ Years)
-Bridging the gap between stunning visual fidelity and optimized codebase performance. I specialize in building assets, writing shaders, designing immersive gameplay loops, and engineering smooth web/game interfaces.
-
-### 📈 PROJECT PIPELINE METRICS
-* 🚀 **1 BIG PROJECT** — *Active Development* (Confidential high-fidelity title)
-* 🎮 **4 SMALL PROJECTS** — Completed gameplay prototypes, interactive sims, and web integrations.
-
----
-
-## 🛠️ TECH STACK & ENGINE SPECS (INVENTORY)
+## 🚀 FEATURED PROJECTS
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💻 Programming Languages</h3>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-      <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎮 Game Dev Engines</h3>
-      <img src="https://img.shields.io/badge/Unreal_Engine_5-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white" />
-      <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎨 Game Design & Art</h3>
-      <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" />
-      <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-      <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌐 Web Development</h3>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-    </td>
-  </tr>
+<tr>
+<td width="33%" valign="top">
+
+**🏛️ The Ancient Explorer**
+<br/><sub>`Unreal Engine 5.7` `PCG`</sub>
+<br/>Cinematic environment & narrative prototype with PCG, lighting and Sequencer.
+<br/><br/>[▶ Watch Trailer](https://shoubhik-bhattacharya-portfolio.vercel.app/) · [Details ↗](https://shoubhik-bhattacharya-portfolio.vercel.app/)
+
+</td>
+<td width="33%" valign="top">
+
+**🎓 VIT Bhopal: Campus VR Tour**
+<br/><sub>`Unreal Engine 5.7` `VR`</sub>
+<br/>Immersive virtual campus tour with interactive navigation and cinematic flow.
+<br/><br/>[▶ Watch Trailer](https://shoubhik-bhattacharya-portfolio.vercel.app/) · [Details ↗](https://shoubhik-bhattacharya-portfolio.vercel.app/)
+
+</td>
+<td width="33%" valign="top">
+
+**👁️ Alexia (Prototype)**
+<br/><sub>`Unreal Engine 5.6` `Horror`</sub>
+<br/>Psychological horror game prototype focused on atmosphere and storytelling.
+<br/><br/>[▶ Watch Trailer](https://shoubhik-bhattacharya-portfolio.vercel.app/) · [Details ↗](https://shoubhik-bhattacharya-portfolio.vercel.app/)
+
+</td>
+</tr>
+</table>
+
+<div align="right"><a href="https://shoubhik-bhattacharya-portfolio.vercel.app/">View All Projects →</a></div>
+
+---
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="./assets/journey-v3.svg" alt="development journey" width="100%" /></td>
+<td width="50%" valign="top"><img src="./assets/currently-v3.svg" alt="currently working on" width="100%" /></td>
+</tr>
 </table>
 
 ---
 
-## 🎯 DEPLOYED OPERATIONS (PROJECTS)
-
-### 👑 THE BIG PROJECT (In Development)
-* **Status**: 🛠️ In Production (Deep-dive mechanics, AAA pipeline integration)
-* **Tech Stack**: Unreal Engine 5 / Unity, Blender, advanced custom shaders, and optimization tools.
-
-### 🕹️ THE SMALL PROJECTS
-1. **🏎️ Car Chasing Sim** | *Arcade Racing Game*
-   * Arcade physics, responsive controls, and high-performance browser rendering.
-   * **Tech**: HTML5, CSS3, Vanilla JS
-   * [▶ Play Now](https://github.com/Shoubhik95/Car-Game-HTML-CSS-JS)
-2. **🌍 VR Campus Tour** | *Immersive Exploration*
-   * Interactive virtual walk-through with fully interactive elements and realistic scale modeling.
-   * **Tech**: Unreal Engine 5, Blender
-3. **💼 Personal Portfolio** | *Vibrant Web Showcase*
-   * A premium, interactive design system displaying game artwork and technical breakdowns.
-   * **Tech**: Figma, HTML, CSS, JavaScript, Vercel
-   * [🚀 Visit Site](https://shoubhik-bhattacharya-portfolio.vercel.app/)
-
-
----
-
-## 📊 GITHUB METRICS & ANALYTICS
+## 📊 GITHUB & DEVELOPMENT ANALYTICS
 
 <div align="center">
-  <table border="0">
-    <tr>
-      <td align="center" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=Shoubhik95&show_icons=true&theme=tokyonight&count_private=true&hide_title=false" alt="GitHub Stats" width="100%"/>
-      </td>
-      <td align="center" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shoubhik95&layout=compact&theme=tokyonight" alt="Top Languages" width="100%"/>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" colspan="2">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=Shoubhik95&theme=tokyonight" alt="GitHub Streak" width="100%"/>
-      </td>
-    </tr>
-  </table>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Shoubhik95&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d0d26&title_color=a78bfa&icon_color=7c3aed&count_private=true" alt="stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shoubhik95&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0d26&title_color=a78bfa&langs_count=8" alt="languages" />
+
+<img src="https://streak-stats.demolab.com/?user=Shoubhik95&theme=tokyonight&hide_border=true&background=0d0d26&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa" alt="streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shoubhik95&bg_color=0d0d26&color=a78bfa&line=7c3aed&point=ffffff&area=true&hide_border=true" alt="activity" width="100%" />
+
 </div>
 
 ---
 
+## 🏆 ACHIEVEMENTS & RECOGNITIONS
 
+| | |
+|---|---|
+| ⭐ **Codeverse 2.0** | Organizer (Metaversity, VIT Bhopal) |
+| 💻 **Design2Code 2.0** | Frontend Hackathon Participant |
+| 🎪 **Advitya** | Tech Fest Contributor |
+| 👥 **Metaversity Club** | Co-Lead (Social Media Team) |
 
----
+<br/>
 
 <div align="center">
-  <img src="./footer-v2.svg" width="100%" alt="footer"/>
-  
-  <br/>
-  
-  <img src="https://komarev.com/ghpvc/?username=Shoubhik95&style=for-the-badge&color=00E5FF&labelColor=06060F&label=DASHBOARD+VISITS" />
+<img src="./footer-v2.svg" alt="footer" width="100%" />
 </div>
