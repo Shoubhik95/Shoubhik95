@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" font-family="'Segoe UI',Arial,Helvetica,sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090918"/><stop offset="0.6" stop-color="#120d33"/><stop offset="1" stop-color="#1a1250"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0.65"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+<linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff"/><stop offset="0.6" stop-color="#c4b5fd"/><stop offset="1" stop-color="#67e8f9"/><animateTransform attributeName="gradientTransform" type="translate" values="-0.4 0;0.4 0;-0.4 0" dur="7s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#32447f"/><stop offset="1" stop-color="#101838"/></linearGradient>
+<linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f6a68"/><stop offset="1" stop-color="#0a2a2e"/></linearGradient>
+<linearGradient id="ctl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2160"/><stop offset="1" stop-color="#15103a"/></linearGradient>
+<linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#090918" stop-opacity="0.97"/><stop offset="0.6" stop-color="#090918" stop-opacity="0.55"/><stop offset="1" stop-color="#090918" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="1000" height="320" rx="16"/></clipPath>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" opacity="0.025"/></pattern>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1000" height="320" fill="url(#bg)"/>
+<circle cx="760" cy="150" r="230" fill="url(#glow)"><animate attributeName="opacity" values="0.55;1;0.55" dur="6s" repeatCount="indefinite"/></circle>
+<g fill="#fff">
+<circle cx="520" cy="40" r="1.3"><animate attributeName="opacity" values="0.1;1;0.1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="640" cy="70" r="1.1"><animate attributeName="opacity" values="1;0.1;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="900" cy="48" r="1.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite"/></circle>
+<circle cx="960" cy="120" r="1.1"><animate attributeName="opacity" values="1;0.2;1" dur="3.4s" repeatCount="indefinite"/></circle>
+<circle cx="440" cy="110" r="1.2"><animate attributeName="opacity" values="0.3;1;0.3" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="120" cy="30" r="1.2"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.8s" repeatCount="indefinite"/></circle>
+</g>
+<polygon points="430,320 540,190 620,250 720,150 820,240 900,180 1000,260 1000,320" fill="url(#m1)"/>
+<polygon points="480,320 610,236 700,284 790,210 890,282 1000,236 1000,320" fill="url(#m2)"/>
+<!-- game controller -->
+<g transform="translate(712 118)">
+<animateTransform attributeName="transform" type="translate" values="712 118;712 110;712 118" dur="4s" repeatCount="indefinite"/>
+<ellipse cx="90" cy="150" rx="90" ry="9" fill="#000" opacity="0.35"/>
+<path d="M30 20 H150 C178 20 196 44 204 84 L214 128 C218 150 196 156 184 142 L164 118 H16 L-4 142 C-16 156 -38 150 -34 128 L-24 84 C-16 44 2 20 30 20Z" transform="translate(0 0) scale(0.86) translate(18 6)" fill="url(#ctl)" stroke="#8b5cf6" stroke-width="2.2"/>
+<g stroke="#67e8f9" stroke-width="3" stroke-linecap="round"><line x1="40" y1="62" x2="40" y2="86"/><line x1="28" y1="74" x2="52" y2="74"/></g>
+<circle cx="140" cy="60" r="6" fill="#f472b6"/><circle cx="156" cy="74" r="6" fill="#67e8f9"/><circle cx="124" cy="74" r="6" fill="#a78bfa"/><circle cx="140" cy="88" r="6" fill="#fde68a"/>
+<circle cx="72" cy="96" r="10" fill="#0d0a2a" stroke="#8b5cf6"/><circle cx="108" cy="96" r="10" fill="#0d0a2a" stroke="#8b5cf6"/>
+<rect x="78" y="56" width="24" height="8" rx="4" fill="#8b5cf6" opacity="0.7"><animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/></rect>
+</g>
+<!-- floating cubes -->
+<g fill="none" stroke="#67e8f9" stroke-opacity="0.7" stroke-width="1.6">
+<rect x="660" y="70" width="18" height="18" transform="rotate(20 669 79)"><animateTransform attributeName="transform" type="rotate" values="20 669 79;380 669 79" dur="14s" repeatCount="indefinite"/></rect>
+<rect x="930" y="190" width="14" height="14"><animateTransform attributeName="transform" type="rotate" values="0 937 197;360 937 197" dur="11s" repeatCount="indefinite"/></rect>
+</g>
+<rect x="0" y="0" width="1000" height="320" fill="url(#scan)"/>
+<rect x="0" y="0" width="660" height="320" fill="url(#fadeL)"/>
+<!-- HUD corners -->
+<g stroke="#a78bfa" stroke-opacity="0.7" stroke-width="2" fill="none"><path d="M18 40 V18 H40"/><path d="M982 40 V18 H960"/><path d="M18 280 V302 H40"/><path d="M982 280 V302 H960"/></g>
+</g>
+<text x="48" y="64" font-size="12" fill="#a78bfa" letter-spacing="3">INDIE GAME DEVELOPER · TECHNICAL ARTIST</text>
+<text x="48" y="122" font-size="52" font-weight="800" fill="url(#name)">Shoubhik</text>
+<text x="48" y="176" font-size="52" font-weight="800" fill="url(#name)">Bhattacharya</text>
+<text x="48" y="212" font-size="16" fill="#d6d0f3">Building immersive worlds in Unreal Engine &amp; Unity</text>
+<g font-size="12" fill="#e5deff">
+<rect x="48" y="240" width="118" height="28" rx="14" fill="#8b5cf6" fill-opacity="0.16" stroke="#a78bfa" stroke-opacity="0.55"/><text x="107" y="259" text-anchor="middle">Unreal Engine 5</text>
+<rect x="176" y="240" width="76" height="28" rx="14" fill="#8b5cf6" fill-opacity="0.16" stroke="#a78bfa" stroke-opacity="0.55"/><text x="214" y="259" text-anchor="middle">Unity</text>
+<rect x="262" y="240" width="84" height="28" rx="14" fill="#8b5cf6" fill-opacity="0.16" stroke="#a78bfa" stroke-opacity="0.55"/><text x="304" y="259" text-anchor="middle">Blender</text>
+<rect x="356" y="240" width="96" height="28" rx="14" fill="#8b5cf6" fill-opacity="0.16" stroke="#a78bfa" stroke-opacity="0.55"/><text x="404" y="259" text-anchor="middle">C# · C++</text>
+</g>
+<rect x="0.75" y="0.75" width="998.5" height="318.5" rx="16" fill="none" stroke="#8b5cf6" stroke-opacity="0.45"/>
+</svg>

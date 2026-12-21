@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" font-family="'Segoe UI',Arial,sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#120d33"/><stop offset="1" stop-color="#090918"/></linearGradient>
+<linearGradient id="n" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c4b5fd"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
+<clipPath id="c"><rect width="1000" height="150" rx="16"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1000" height="150" fill="url(#bg)"/>
+<polygon points="0,150 0,105 90,70 170,100 270,55 380,100 470,80 580,110 690,62 800,98 900,72 1000,100 1000,150" fill="#15123f"/>
+<polygon points="0,150 0,125 120,100 240,126 360,104 500,130 640,102 780,128 900,108 1000,126 1000,150" fill="#0d0b2b"/>
+<g fill="#fff"><circle cx="150" cy="30" r="1.2"><animate attributeName="opacity" values="0.1;1;0.1" dur="3s" repeatCount="indefinite"/></circle><circle cx="420" cy="20" r="1.2"><animate attributeName="opacity" values="1;0.1;1" dur="4s" repeatCount="indefinite"/></circle><circle cx="860" cy="34" r="1.2"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.3s" repeatCount="indefinite"/></circle></g></g>
+<text x="500" y="52" font-size="20" font-weight="700" fill="url(#n)" text-anchor="middle" letter-spacing="2">LET'S BUILD SOMETHING LEGENDARY</text>
+<text x="500" y="76" font-size="12" fill="#a9a4c9" text-anchor="middle">Open to game development and technical art internships</text>
+<rect x="0.75" y="0.75" width="998.5" height="148.5" rx="16" fill="none" stroke="#8b5cf6" stroke-opacity="0.4"/>
+</svg>
