@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://shoubhik-bhattacharya-portfolio.vercel.app/"><img src="./assets/profile-v4.svg" alt="Shoubhik Bhattacharya - Game Developer and Technical Artist Portfolio" width="100%" /></a>
+<a href="https://shoubhik-bhattacharya-portfolio.vercel.app/"><img src="./assets/profile.svg?v=2026122118" alt="Shoubhik Bhattacharya - Indie Game Developer and Technical Artist" width="100%" /></a>
 
 <br/>
 
